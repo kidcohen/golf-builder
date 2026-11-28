@@ -887,3 +887,8 @@
 [11-28 06:52] CRAWL_FAIL   Sleepy Hollow
 [11-28 06:52] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [11-28 06:52] RUN DONE: +0 built, 11 failed this run. Total terrain courses now: 50
+[11-28 15:09] CLOUD BUILD START: 334 targets, 70 built, 232 to attempt, budget 18000s
+[11-28 15:09] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[11-28 15:45] CRAWL_FAIL   Camargo
+[11-28 15:53] CRAWL_FAIL   Garden City
+[11-28 16:56] CRAWL_FAIL   Lofoten Links
