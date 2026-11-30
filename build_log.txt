@@ -932,3 +932,19 @@
 [11-29 18:30] CRAWL_FAIL   Shanqin Bay
 [11-29 19:25] CRAWL_FAIL   Sleepy Hollow
 [11-29 19:25] LOCATE_FAIL  The Lido (Sand Valley)
+[11-29 23:45] CLOUD BUILD START: 334 targets, 70 built, 232 to attempt, budget 18000s
+[11-29 23:45] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[11-29 23:54] CRAWL_FAIL   Camargo
+[11-30 00:04] CRAWL_FAIL   Garden City
+[11-30 01:14] CRAWL_FAIL   Lofoten Links
+[11-30 02:00] CRAWL_FAIL   Oak Hill (East)
+[11-30 02:10] CRAWL_FAIL   Pinehurst No. 2
+[11-30 03:10] CRAWL_FAIL   Prairie Dunes
+[11-30 03:10] LOCATE_FAIL  Real Club Valderrama
+[11-30 03:10] LOCATE_FAIL  Rock Creek Cattle Company
+[11-30 04:05] CRAWL_FAIL   Shanqin Bay
+[11-30 04:33] CRAWL_FAIL   Sleepy Hollow
+[11-30 04:34] LOCATE_FAIL  The Lido (Sand Valley)
+[11-30 05:21] CRAWL_FAIL   Trump International Golf Links (Old)
+[11-30 05:21] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[11-30 05:21] RUN DONE: +0 built, 13 failed this run. Total terrain courses now: 50
