@@ -964,3 +964,8 @@
 [11-30 12:17] CRAWL_FAIL   Trump International Golf Links (Old)
 [11-30 12:18] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [11-30 12:18] RUN DONE: +0 built, 13 failed this run. Total terrain courses now: 50
+[12-01 01:13] CLOUD BUILD START: 334 targets, 70 built, 232 to attempt, budget 18000s
+[12-01 01:13] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-01 01:14] LOCATE_FAIL  Camargo
+[12-01 01:57] CRAWL_FAIL   Garden City
+[12-01 04:59] CRAWL_FAIL   Lofoten Links
