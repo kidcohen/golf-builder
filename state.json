@@ -524,5 +524,32 @@
   "cat": "parkland",
   "audit": "pass",
   "rv": 3
+ },
+ "Banff Springs": {
+  "status": "CRAWL_FAIL"
+ },
+ "Barnbougle Lost Farm": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "Brittas Bay": {
+  "status": "LOCATE_FAIL"
+ },
+ "Cabo del Sol (Cove Club)": {
+  "status": "CRAWL_FAIL"
+ },
+ "Cape Breton Highlands Links": {
+  "status": "LOCATE_FAIL"
+ },
+ "Capilano": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Carne (Wild Atlantic Dunes)": {
+  "status": "CRAWL_FAIL"
  }
 }

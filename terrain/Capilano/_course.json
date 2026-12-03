@@ -1,0 +1,162 @@
+{
+ "course": "Capilano",
+ "source": "openstreetmap",
+ "holes": [
+  {
+   "hole": 1,
+   "stem": "hole_01",
+   "par": 5,
+   "length": 487.1
+  },
+  {
+   "hole": 2,
+   "stem": "hole_02",
+   "par": 4,
+   "length": 425.4
+  },
+  {
+   "hole": 3,
+   "stem": "hole_03",
+   "par": 5,
+   "length": 495.2
+  },
+  {
+   "hole": 4,
+   "stem": "hole_04",
+   "par": 3,
+   "length": 153.7
+  },
+  {
+   "hole": 5,
+   "stem": "hole_05",
+   "par": 5,
+   "length": 520.6
+  },
+  {
+   "hole": 6,
+   "stem": "hole_06",
+   "par": 4,
+   "length": 423.6
+  },
+  {
+   "hole": 7,
+   "stem": "hole_07",
+   "par": 4,
+   "length": 431.1
+  },
+  {
+   "hole": 8,
+   "stem": "hole_08",
+   "par": 4,
+   "length": 370.7
+  },
+  {
+   "hole": 9,
+   "stem": "hole_09",
+   "par": 3,
+   "length": 185.3
+  },
+  {
+   "hole": 10,
+   "stem": "hole_10",
+   "par": 4,
+   "length": 425.2
+  },
+  {
+   "hole": 11,
+   "stem": "hole_11",
+   "par": 3,
+   "length": 168.7
+  },
+  {
+   "hole": 12,
+   "stem": "hole_12",
+   "par": 4,
+   "length": 360.0
+  },
+  {
+   "hole": 13,
+   "stem": "hole_13",
+   "par": 4,
+   "length": 446.1
+  },
+  {
+   "hole": 14,
+   "stem": "hole_14",
+   "par": 3,
+   "length": 154.0
+  },
+  {
+   "hole": 15,
+   "stem": "hole_15",
+   "par": 4,
+   "length": 414.0
+  },
+  {
+   "hole": 16,
+   "stem": "hole_16",
+   "par": 4,
+   "length": 246.3
+  },
+  {
+   "hole": 17,
+   "stem": "hole_17",
+   "par": 5,
+   "length": 498.0
+  },
+  {
+   "hole": 18,
+   "stem": "hole_18",
+   "par": 5,
+   "length": 575.5
+  }
+ ],
+ "weather": {
+  "wind_speed_mph": 10.0,
+  "wind_dir_deg": 58,
+  "rain": 0.05,
+  "wetness": 1.0
+ },
+ "palette": {
+  "grassFair": [
+   0.28,
+   0.55,
+   0.15
+  ],
+  "grassRough": [
+   0.18,
+   0.38,
+   0.12
+  ],
+  "rock": [
+   0.34,
+   0.34,
+   0.33
+  ],
+  "deep": 1192007,
+  "shallow": 3833762,
+  "fairway": [
+   0.28,
+   0.55,
+   0.15
+  ],
+  "rough": [
+   0.18,
+   0.38,
+   0.12
+  ]
+ },
+ "tree_profile": [
+  0.3,
+  0.6,
+  0.02,
+  0.08,
+  0.0
+ ],
+ "backdrop": {
+  "type": "forest",
+  "height": 130,
+  "snow": false
+ },
+ "links": false
+}
