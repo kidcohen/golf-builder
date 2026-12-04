@@ -1006,3 +1006,32 @@
 [12-03 11:33] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
 [12-03 11:33] TIME BUDGET HIT — stopping cleanly at +2 built this run (resumes next run)
 [12-03 11:33] RUN DONE: +2 built, 18 failed this run. Total terrain courses now: 52
+[12-04 07:35] CLOUD BUILD START: 334 targets, 72 built, 230 to attempt, budget 18000s
+[12-04 07:35] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-04 07:35] LOCATE_FAIL  Camargo
+[12-04 07:42] CRAWL_FAIL   Garden City
+[12-04 08:01] CRAWL_FAIL   Lofoten Links
+[12-04 08:19] CRAWL_FAIL   Oak Hill (East)
+[12-04 08:31] CRAWL_FAIL   Pinehurst No. 2
+[12-04 08:47] CRAWL_FAIL   Prairie Dunes
+[12-04 08:47] LOCATE_FAIL  Real Club Valderrama
+[12-04 08:48] LOCATE_FAIL  Rock Creek Cattle Company
+[12-04 09:00] CRAWL_FAIL   Shanqin Bay
+[12-04 09:14] CRAWL_FAIL   Sleepy Hollow
+[12-04 09:15] LOCATE_FAIL  The Lido (Sand Valley)
+[12-04 09:30] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-04 09:37] CRAWL_FAIL   Banff Springs
+[12-04 09:38] LOCATE_FAIL  Brittas Bay
+[12-04 09:52] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-04 09:52] LOCATE_FAIL  Cape Breton Highlands Links
+[12-04 10:05] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-04 10:06] LOCATE_FAIL  Childress Hall (Upper)
+[12-04 10:15] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-04 10:36] BUILT        Diamante (Dunes)  [links]  (best-effort)
+[12-04 10:42] BUILT        Eastward Ho!  [parkland]  (PASS)
+[12-04 10:53] CRAWL_FAIL   Gleneagles (King's)
+[12-04 10:58] BUILT        Hamilton Golf & Country Club  [parkland]  (PASS)
+[12-04 10:59] LOCATE_FAIL  Jack's Point
+[12-04 12:42] BUILT        Kauri Cliffs  [links]  (best-effort)
+[12-04 12:42] TIME BUDGET HIT — stopping cleanly at +4 built this run (resumes next run)
+[12-04 12:42] RUN DONE: +4 built, 22 failed this run. Total terrain courses now: 56

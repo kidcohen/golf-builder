@@ -551,5 +551,41 @@
  },
  "Carne (Wild Atlantic Dunes)": {
   "status": "CRAWL_FAIL"
+ },
+ "Childress Hall (Upper)": {
+  "status": "LOCATE_FAIL"
+ },
+ "County Sligo (Rosses Point)": {
+  "status": "CRAWL_FAIL"
+ },
+ "Diamante (Dunes)": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "Eastward Ho!": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Gleneagles (King's)": {
+  "status": "CRAWL_FAIL"
+ },
+ "Hamilton Golf & Country Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Jack's Point": {
+  "status": "LOCATE_FAIL"
+ },
+ "Kauri Cliffs": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "best_effort",
+  "rv": 3
  }
 }
