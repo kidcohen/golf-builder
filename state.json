@@ -638,5 +638,38 @@
  },
  "Old Head of Kinsale": {
   "status": "CRAWL_FAIL"
+ },
+ "PGA Golf Club An Ying (Yangtze Dunes)": {
+  "status": "LOCATE_FAIL"
+ },
+ "Panmure": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Peninsula Kingswood (North)": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Portstewart (Strand)": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Punta Espada": {
+  "status": "CRAWL_FAIL"
+ },
+ "Royal Adelaide": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Royal St David's": {
+  "status": "CRAWL_FAIL"
  }
 }
