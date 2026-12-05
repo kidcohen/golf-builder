@@ -587,5 +587,56 @@
   "cat": "links",
   "audit": "best_effort",
   "rv": 3
+ },
+ "Kiawah Island (Ocean)": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Les Bordes (New)": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "Loch Lomond": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Metropolitan": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Mid Ocean Club": {
+  "status": "CRAWL_FAIL"
+ },
+ "National Golf Club of Canada": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Nine Bridges": {
+  "status": "CRAWL_FAIL"
+ },
+ "Ocean Dunes": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Ohoopee Match Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "Old Head of Kinsale": {
+  "status": "CRAWL_FAIL"
  }
 }
