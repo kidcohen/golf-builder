@@ -1137,3 +1137,37 @@
 [12-06 01:03] BUILT        Santapazienza  [parkland]  (best-effort)
 [12-06 01:03] TIME BUDGET HIT — stopping cleanly at +1 built this run (resumes next run)
 [12-06 01:03] RUN DONE: +1 built, 28 failed this run. Total terrain courses now: 68
+[12-06 06:01] CLOUD BUILD START: 334 targets, 88 built, 213 to attempt, budget 18000s
+[12-06 06:01] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-06 06:02] LOCATE_FAIL  Camargo
+[12-06 06:10] CRAWL_FAIL   Garden City
+[12-06 06:25] CRAWL_FAIL   Lofoten Links
+[12-06 06:45] CRAWL_FAIL   Oak Hill (East)
+[12-06 06:53] CRAWL_FAIL   Pinehurst No. 2
+[12-06 07:08] CRAWL_FAIL   Prairie Dunes
+[12-06 07:08] LOCATE_FAIL  Real Club Valderrama
+[12-06 07:09] LOCATE_FAIL  Rock Creek Cattle Company
+[12-06 07:29] CRAWL_FAIL   Shanqin Bay
+[12-06 07:42] CRAWL_FAIL   Sleepy Hollow
+[12-06 07:42] LOCATE_FAIL  The Lido (Sand Valley)
+[12-06 08:00] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-06 08:09] CRAWL_FAIL   Banff Springs
+[12-06 08:10] LOCATE_FAIL  Brittas Bay
+[12-06 08:28] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-06 08:28] LOCATE_FAIL  Cape Breton Highlands Links
+[12-06 08:43] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-06 08:43] LOCATE_FAIL  Childress Hall (Upper)
+[12-06 08:52] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-06 09:00] CRAWL_FAIL   Gleneagles (King's)
+[12-06 09:01] LOCATE_FAIL  Jack's Point
+[12-06 09:15] CRAWL_FAIL   Mid Ocean Club
+[12-06 09:22] CRAWL_FAIL   Nine Bridges
+[12-06 09:39] CRAWL_FAIL   Old Head of Kinsale
+[12-06 09:39] LOCATE_FAIL  PGA Golf Club An Ying (Yangtze Dunes)
+[12-06 10:10] CRAWL_FAIL   Punta Espada
+[12-06 10:21] CRAWL_FAIL   Royal St David's
+[12-06 10:30] BUILT        Sentosa (Serapong)  [parkland]  (PASS)
+[12-06 10:44] BUILT        Southern Hills  [parkland]  (best-effort)
+[12-06 11:02] BUILT        St Andrews Beach  [links]  (PASS)
+[12-06 11:02] TIME BUDGET HIT — stopping cleanly at +3 built this run (resumes next run)
+[12-06 11:02] RUN DONE: +3 built, 28 failed this run. Total terrain courses now: 71
