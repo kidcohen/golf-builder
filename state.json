@@ -262,7 +262,7 @@
   "rv": 3
  },
  "Camargo": {
-  "status": "LOCATE_FAIL"
+  "status": "CRAWL_FAIL"
  },
  "CapRock Ranch": {
   "status": "BUILT",
@@ -695,5 +695,14 @@
   "cat": "links",
   "audit": "pass",
   "rv": 3
+ },
+ "The Country Club (Brookline)": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "The National (Old)": {
+  "status": "CRAWL_FAIL"
  }
 }
