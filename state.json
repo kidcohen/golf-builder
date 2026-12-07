@@ -704,5 +704,11 @@
  },
  "The National (Old)": {
   "status": "CRAWL_FAIL"
+ },
+ "The Renaissance Club": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "best_effort",
+  "rv": 3
  }
 }
