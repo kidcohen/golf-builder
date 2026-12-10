@@ -1353,3 +1353,39 @@
 [12-10 01:07] CRAWL_FAIL   Banff Springs
 [12-10 01:07] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-10 01:07] RUN DONE: +0 built, 14 failed this run. Total terrain courses now: 76
+[12-10 13:17] CLOUD BUILD START: 334 targets, 96 built, 204 to attempt, budget 18000s
+[12-10 13:17] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-10 13:18] LOCATE_FAIL  Camargo
+[12-10 13:25] CRAWL_FAIL   Garden City
+[12-10 13:34] CRAWL_FAIL   Lofoten Links
+[12-10 13:50] CRAWL_FAIL   Oak Hill (East)
+[12-10 14:00] CRAWL_FAIL   Pinehurst No. 2
+[12-10 14:12] CRAWL_FAIL   Prairie Dunes
+[12-10 14:12] LOCATE_FAIL  Real Club Valderrama
+[12-10 14:13] LOCATE_FAIL  Rock Creek Cattle Company
+[12-10 14:23] CRAWL_FAIL   Shanqin Bay
+[12-10 14:34] CRAWL_FAIL   Sleepy Hollow
+[12-10 14:34] LOCATE_FAIL  The Lido (Sand Valley)
+[12-10 14:52] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-10 15:00] CRAWL_FAIL   Banff Springs
+[12-10 15:01] LOCATE_FAIL  Brittas Bay
+[12-10 15:13] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-10 15:14] LOCATE_FAIL  Cape Breton Highlands Links
+[12-10 15:22] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-10 15:23] LOCATE_FAIL  Childress Hall (Upper)
+[12-10 15:35] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-10 15:46] CRAWL_FAIL   Gleneagles (King's)
+[12-10 15:47] LOCATE_FAIL  Jack's Point
+[12-10 16:02] CRAWL_FAIL   Mid Ocean Club
+[12-10 16:19] CRAWL_FAIL   Nine Bridges
+[12-10 16:31] CRAWL_FAIL   Old Head of Kinsale
+[12-10 16:31] LOCATE_FAIL  PGA Golf Club An Ying (Yangtze Dunes)
+[12-10 16:54] CRAWL_FAIL   Punta Espada
+[12-10 17:10] CRAWL_FAIL   Royal St David's
+[12-10 17:38] CRAWL_FAIL   The National (Old)
+[12-10 17:41] BUILT        Waterville  [links]  (PASS)
+[12-10 18:03] CRAWL_FAIL   Wentworth (West)
+[12-10 18:13] CRAWL_FAIL   West Sussex
+[12-10 18:33] BUILT        Western Gailes  [links]  (best-effort)
+[12-10 18:33] TIME BUDGET HIT — stopping cleanly at +2 built this run (resumes next run)
+[12-10 18:33] RUN DONE: +2 built, 31 failed this run. Total terrain courses now: 78

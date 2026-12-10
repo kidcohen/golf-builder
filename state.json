@@ -262,7 +262,7 @@
   "rv": 3
  },
  "Camargo": {
-  "status": "CRAWL_FAIL"
+  "status": "LOCATE_FAIL"
  },
  "CapRock Ranch": {
   "status": "BUILT",
@@ -726,6 +726,24 @@
  "Walton Heath (Old)": {
   "status": "BUILT",
   "cat": "heath",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "Waterville": {
+  "status": "BUILT",
+  "cat": "links",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Wentworth (West)": {
+  "status": "CRAWL_FAIL"
+ },
+ "West Sussex": {
+  "status": "CRAWL_FAIL"
+ },
+ "Western Gailes": {
+  "status": "BUILT",
+  "cat": "links",
   "audit": "best_effort",
   "rv": 3
  }
