@@ -262,7 +262,7 @@
   "rv": 3
  },
  "Camargo": {
-  "status": "LOCATE_FAIL"
+  "status": "CRAWL_FAIL"
  },
  "CapRock Ranch": {
   "status": "BUILT",
@@ -538,7 +538,7 @@
   "status": "LOCATE_FAIL"
  },
  "Cabo del Sol (Cove Club)": {
-  "status": "CRAWL_FAIL"
+  "status": "LOCATE_FAIL"
  },
  "Cape Breton Highlands Links": {
   "status": "LOCATE_FAIL"
