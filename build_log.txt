@@ -1422,3 +1422,20 @@
 [12-11 14:05] CRAWL_FAIL   Wentworth (West)
 [12-11 14:05] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-11 14:05] RUN DONE: +0 built, 30 failed this run. Total terrain courses now: 78
+[12-12 05:15] CLOUD BUILD START: 334 targets, 98 built, 202 to attempt, budget 18000s
+[12-12 05:15] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-12 05:16] LOCATE_FAIL  Camargo
+[12-12 05:45] CRAWL_FAIL   Garden City
+[12-12 06:27] CRAWL_FAIL   Lofoten Links
+[12-12 07:14] CRAWL_FAIL   Oak Hill (East)
+[12-12 07:55] CRAWL_FAIL   Pinehurst No. 2
+[12-12 08:35] CRAWL_FAIL   Prairie Dunes
+[12-12 08:35] LOCATE_FAIL  Real Club Valderrama
+[12-12 08:36] LOCATE_FAIL  Rock Creek Cattle Company
+[12-12 09:17] CRAWL_FAIL   Shanqin Bay
+[12-12 09:52] CRAWL_FAIL   Sleepy Hollow
+[12-12 09:52] LOCATE_FAIL  The Lido (Sand Valley)
+[12-12 10:10] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-12 10:17] CRAWL_FAIL   Banff Springs
+[12-12 10:17] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[12-12 10:17] RUN DONE: +0 built, 14 failed this run. Total terrain courses now: 78
