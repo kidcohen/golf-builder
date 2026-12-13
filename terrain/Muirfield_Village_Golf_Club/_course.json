@@ -1,0 +1,162 @@
+{
+ "course": "Muirfield Village Golf Club",
+ "source": "openstreetmap",
+ "holes": [
+  {
+   "hole": 1,
+   "stem": "hole_01",
+   "par": 4,
+   "length": 412.9
+  },
+  {
+   "hole": 2,
+   "stem": "hole_02",
+   "par": 4,
+   "length": 457.7
+  },
+  {
+   "hole": 3,
+   "stem": "hole_03",
+   "par": 4,
+   "length": 386.1
+  },
+  {
+   "hole": 4,
+   "stem": "hole_04",
+   "par": 3,
+   "length": 212.3
+  },
+  {
+   "hole": 5,
+   "stem": "hole_05",
+   "par": 4,
+   "length": 379.8
+  },
+  {
+   "hole": 6,
+   "stem": "hole_06",
+   "par": 4,
+   "length": 340.0
+  },
+  {
+   "hole": 7,
+   "stem": "hole_07",
+   "par": 3,
+   "length": 189.8
+  },
+  {
+   "hole": 8,
+   "stem": "hole_08",
+   "par": 3,
+   "length": 201.5
+  },
+  {
+   "hole": 9,
+   "stem": "hole_09",
+   "par": 4,
+   "length": 396.8
+  },
+  {
+   "hole": 10,
+   "stem": "hole_10",
+   "par": 4,
+   "length": 373.9
+  },
+  {
+   "hole": 11,
+   "stem": "hole_11",
+   "par": 3,
+   "length": 183.3
+  },
+  {
+   "hole": 12,
+   "stem": "hole_12",
+   "par": 3,
+   "length": 172.8
+  },
+  {
+   "hole": 13,
+   "stem": "hole_13",
+   "par": 4,
+   "length": 375.3
+  },
+  {
+   "hole": 14,
+   "stem": "hole_14",
+   "par": 3,
+   "length": 207.6
+  },
+  {
+   "hole": 15,
+   "stem": "hole_15",
+   "par": 3,
+   "length": 218.8
+  },
+  {
+   "hole": 16,
+   "stem": "hole_16",
+   "par": 3,
+   "length": 200.1
+  },
+  {
+   "hole": 17,
+   "stem": "hole_17",
+   "par": 3,
+   "length": 169.9
+  },
+  {
+   "hole": 18,
+   "stem": "hole_18",
+   "par": 4,
+   "length": 435.0
+  }
+ ],
+ "weather": {
+  "wind_speed_mph": 9.1,
+  "wind_dir_deg": 205,
+  "rain": 0.0,
+  "wetness": 0.0
+ },
+ "palette": {
+  "grassFair": [
+   0.28,
+   0.55,
+   0.15
+  ],
+  "grassRough": [
+   0.18,
+   0.38,
+   0.12
+  ],
+  "rock": [
+   0.34,
+   0.34,
+   0.33
+  ],
+  "deep": 1192007,
+  "shallow": 3833762,
+  "fairway": [
+   0.28,
+   0.55,
+   0.15
+  ],
+  "rough": [
+   0.18,
+   0.38,
+   0.12
+  ]
+ },
+ "tree_profile": [
+  0.3,
+  0.6,
+  0.02,
+  0.08,
+  0.0
+ ],
+ "backdrop": {
+  "type": "forest",
+  "height": 130,
+  "snow": false
+ },
+ "links": false
+}

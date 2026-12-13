@@ -746,5 +746,14 @@
   "cat": "links",
   "audit": "best_effort",
   "rv": 3
+ },
+ "The Country Club: The Main Course": {
+  "status": "LOCATE_FAIL"
+ },
+ "Muirfield Village Golf Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "best_effort",
+  "rv": 3
  }
 }
