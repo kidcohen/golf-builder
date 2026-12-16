@@ -1570,3 +1570,8 @@
 [12-15 05:55] CRAWL_FAIL   The National (Old)
 [12-15 05:55] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-15 05:55] RUN DONE: +0 built, 29 failed this run. Total terrain courses now: 79
+[12-16 01:59] CLOUD BUILD START: 334 targets, 99 built, 201 to attempt, budget 18000s
+[12-16 01:59] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-16 07:04] CRAWL_FAIL   Camargo
+[12-16 07:04] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[12-16 07:04] RUN DONE: +0 built, 2 failed this run. Total terrain courses now: 79
