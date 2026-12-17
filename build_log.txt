@@ -1591,3 +1591,34 @@
 [12-16 22:04] CRAWL_FAIL   Trump International Golf Links (Old)
 [12-16 22:04] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-16 22:04] RUN DONE: +0 built, 13 failed this run. Total terrain courses now: 79
+[12-16 23:48] CLOUD BUILD START: 334 targets, 99 built, 201 to attempt, budget 18000s
+[12-16 23:49] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-16 23:59] CRAWL_FAIL   Camargo
+[12-17 00:10] CRAWL_FAIL   Garden City
+[12-17 00:22] CRAWL_FAIL   Lofoten Links
+[12-17 00:40] CRAWL_FAIL   Oak Hill (East)
+[12-17 00:53] CRAWL_FAIL   Pinehurst No. 2
+[12-17 01:07] CRAWL_FAIL   Prairie Dunes
+[12-17 01:07] LOCATE_FAIL  Real Club Valderrama
+[12-17 01:08] LOCATE_FAIL  Rock Creek Cattle Company
+[12-17 01:26] CRAWL_FAIL   Shanqin Bay
+[12-17 01:43] CRAWL_FAIL   Sleepy Hollow
+[12-17 01:43] LOCATE_FAIL  The Lido (Sand Valley)
+[12-17 02:00] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-17 02:09] CRAWL_FAIL   Banff Springs
+[12-17 02:10] LOCATE_FAIL  Brittas Bay
+[12-17 02:29] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-17 02:29] LOCATE_FAIL  Cape Breton Highlands Links
+[12-17 02:40] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-17 02:41] LOCATE_FAIL  Childress Hall (Upper)
+[12-17 02:53] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-17 03:02] CRAWL_FAIL   Gleneagles (King's)
+[12-17 03:02] LOCATE_FAIL  Jack's Point
+[12-17 03:12] CRAWL_FAIL   Mid Ocean Club
+[12-17 03:28] CRAWL_FAIL   Nine Bridges
+[12-17 03:58] CRAWL_FAIL   Old Head of Kinsale
+[12-17 03:58] LOCATE_FAIL  PGA Golf Club An Ying (Yangtze Dunes)
+[12-17 04:46] CRAWL_FAIL   Punta Espada
+[12-17 04:54] CRAWL_FAIL   Royal St David's
+[12-17 04:54] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[12-17 04:54] RUN DONE: +0 built, 28 failed this run. Total terrain courses now: 79
