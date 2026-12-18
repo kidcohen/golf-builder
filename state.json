@@ -262,7 +262,7 @@
   "rv": 3
  },
  "Camargo": {
-  "status": "CRAWL_FAIL"
+  "status": "LOCATE_FAIL"
  },
  "CapRock Ranch": {
   "status": "BUILT",
@@ -766,6 +766,18 @@
   "status": "BUILT",
   "cat": "parkland",
   "audit": "pass",
+  "rv": 3
+ },
+ "The Honors Course": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "Pikewood National Golf Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "best_effort",
   "rv": 3
  }
 }

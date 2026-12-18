@@ -1723,3 +1723,40 @@
 [12-18 09:13] CRAWL_FAIL   The National (Old)
 [12-18 09:13] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-18 09:13] RUN DONE: +0 built, 29 failed this run. Total terrain courses now: 81
+[12-18 12:05] CLOUD BUILD START: 334 targets, 101 built, 199 to attempt, budget 18000s
+[12-18 12:05] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-18 12:05] LOCATE_FAIL  Camargo
+[12-18 12:13] CRAWL_FAIL   Garden City
+[12-18 12:26] CRAWL_FAIL   Lofoten Links
+[12-18 12:37] CRAWL_FAIL   Oak Hill (East)
+[12-18 12:44] CRAWL_FAIL   Pinehurst No. 2
+[12-18 12:53] CRAWL_FAIL   Prairie Dunes
+[12-18 12:53] LOCATE_FAIL  Real Club Valderrama
+[12-18 12:53] LOCATE_FAIL  Rock Creek Cattle Company
+[12-18 13:07] CRAWL_FAIL   Shanqin Bay
+[12-18 13:22] CRAWL_FAIL   Sleepy Hollow
+[12-18 13:22] LOCATE_FAIL  The Lido (Sand Valley)
+[12-18 13:33] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-18 13:42] CRAWL_FAIL   Banff Springs
+[12-18 13:43] LOCATE_FAIL  Brittas Bay
+[12-18 13:55] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-18 13:55] LOCATE_FAIL  Cape Breton Highlands Links
+[12-18 14:07] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-18 14:07] LOCATE_FAIL  Childress Hall (Upper)
+[12-18 14:15] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-18 14:23] CRAWL_FAIL   Gleneagles (King's)
+[12-18 14:24] LOCATE_FAIL  Jack's Point
+[12-18 14:35] CRAWL_FAIL   Mid Ocean Club
+[12-18 14:46] CRAWL_FAIL   Nine Bridges
+[12-18 15:01] CRAWL_FAIL   Old Head of Kinsale
+[12-18 15:01] LOCATE_FAIL  PGA Golf Club An Ying (Yangtze Dunes)
+[12-18 15:25] CRAWL_FAIL   Punta Espada
+[12-18 15:36] CRAWL_FAIL   Royal St David's
+[12-18 15:58] CRAWL_FAIL   The National (Old)
+[12-18 16:25] CRAWL_FAIL   Wentworth (West)
+[12-18 16:34] CRAWL_FAIL   West Sussex
+[12-18 16:34] LOCATE_FAIL  The Country Club: The Main Course
+[12-18 16:51] BUILT        The Honors Course  [parkland]  (best-effort)
+[12-18 17:09] BUILT        Pikewood National Golf Club  [parkland]  (best-effort)
+[12-18 17:09] TIME BUDGET HIT — stopping cleanly at +2 built this run (resumes next run)
+[12-18 17:09] RUN DONE: +2 built, 32 failed this run. Total terrain courses now: 83
