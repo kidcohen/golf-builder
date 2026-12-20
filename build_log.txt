@@ -1845,3 +1845,6 @@
 [12-19 16:38] CRAWL_FAIL   West Sussex
 [12-19 16:38] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-19 16:38] RUN DONE: +0 built, 31 failed this run. Total terrain courses now: 83
+[12-19 22:06] CLOUD BUILD START: 334 targets, 103 built, 197 to attempt, budget 18000s
+[12-19 22:06] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-19 22:07] LOCATE_FAIL  Camargo
