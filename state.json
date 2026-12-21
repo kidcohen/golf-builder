@@ -493,7 +493,7 @@
   "status": "LOCATE_FAIL"
  },
  "Trump International Golf Links (Old)": {
-  "status": "LOCATE_FAIL"
+  "status": "CRAWL_FAIL"
  },
  "Victoria (Australia)": {
   "status": "BUILT",
@@ -526,7 +526,7 @@
   "rv": 3
  },
  "Banff Springs": {
-  "status": "LOCATE_FAIL"
+  "status": "CRAWL_FAIL"
  },
  "Barnbougle Lost Farm": {
   "status": "BUILT",
@@ -538,7 +538,7 @@
   "status": "LOCATE_FAIL"
  },
  "Cabo del Sol (Cove Club)": {
-  "status": "LOCATE_FAIL"
+  "status": "CRAWL_FAIL"
  },
  "Cape Breton Highlands Links": {
   "status": "LOCATE_FAIL"
