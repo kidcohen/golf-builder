@@ -779,5 +779,17 @@
   "cat": "parkland",
   "audit": "best_effort",
   "rv": 3
+ },
+ "The Olympic Club: Lake": {
+  "status": "LOCATE_FAIL"
+ },
+ "The Alotian Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Congaree Golf Club": {
+  "status": "CRAWL_FAIL"
  }
 }
