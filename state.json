@@ -791,5 +791,71 @@
  },
  "Congaree Golf Club": {
   "status": "CRAWL_FAIL"
+ },
+ "TPC Sawgrass: Stadium": {
+  "status": "LOCATE_FAIL"
+ },
+ "Gozzer Ranch Golf and Lake Club": {
+  "status": "LOCATE_FAIL"
+ },
+ "Erin Hills Golf Course": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "best_effort",
+  "rv": 3
+ },
+ "Castle Pines Golf Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Sebonack Golf Club": {
+  "status": "CRAWL_FAIL"
+ },
+ "Monterey Peninsula Country Club: Shore": {
+  "status": "LOCATE_FAIL"
+ },
+ "California Golf Club": {
+  "status": "CRAWL_FAIL"
+ },
+ "Nanea Golf Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Victoria National Golf Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Cherry Hills Country Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Interlachen Country Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Whispering Pines Golf Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
+ },
+ "Congressional Country Club: Blue": {
+  "status": "LOCATE_FAIL"
+ },
+ "Calusa Pines Golf Club": {
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
  }
 }

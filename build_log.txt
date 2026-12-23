@@ -2077,3 +2077,54 @@
 [12-23 03:51] CRAWL_FAIL   The National (Old)
 [12-23 03:51] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-23 03:51] RUN DONE: +0 built, 29 failed this run. Total terrain courses now: 84
+[12-23 04:58] CLOUD BUILD START: 334 targets, 104 built, 196 to attempt, budget 18000s
+[12-23 04:58] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-23 04:59] LOCATE_FAIL  Camargo
+[12-23 05:05] CRAWL_FAIL   Garden City
+[12-23 05:37] CRAWL_FAIL   Lofoten Links
+[12-23 06:05] CRAWL_FAIL   Oak Hill (East)
+[12-23 06:11] CRAWL_FAIL   Pinehurst No. 2
+[12-23 06:19] CRAWL_FAIL   Prairie Dunes
+[12-23 06:19] LOCATE_FAIL  Real Club Valderrama
+[12-23 06:20] LOCATE_FAIL  Rock Creek Cattle Company
+[12-23 06:30] CRAWL_FAIL   Shanqin Bay
+[12-23 06:40] CRAWL_FAIL   Sleepy Hollow
+[12-23 06:40] LOCATE_FAIL  The Lido (Sand Valley)
+[12-23 06:47] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-23 06:51] CRAWL_FAIL   Banff Springs
+[12-23 06:51] LOCATE_FAIL  Brittas Bay
+[12-23 07:01] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-23 07:01] LOCATE_FAIL  Cape Breton Highlands Links
+[12-23 07:07] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-23 07:07] LOCATE_FAIL  Childress Hall (Upper)
+[12-23 07:12] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-23 07:15] CRAWL_FAIL   Gleneagles (King's)
+[12-23 07:15] LOCATE_FAIL  Jack's Point
+[12-23 07:22] CRAWL_FAIL   Mid Ocean Club
+[12-23 07:27] CRAWL_FAIL   Nine Bridges
+[12-23 07:34] CRAWL_FAIL   Old Head of Kinsale
+[12-23 07:35] LOCATE_FAIL  PGA Golf Club An Ying (Yangtze Dunes)
+[12-23 08:02] CRAWL_FAIL   Punta Espada
+[12-23 08:05] CRAWL_FAIL   Royal St David's
+[12-23 08:29] CRAWL_FAIL   The National (Old)
+[12-23 08:42] CRAWL_FAIL   Wentworth (West)
+[12-23 08:47] CRAWL_FAIL   West Sussex
+[12-23 08:47] LOCATE_FAIL  The Country Club: The Main Course
+[12-23 08:47] LOCATE_FAIL  The Olympic Club: Lake
+[12-23 08:51] CRAWL_FAIL   Congaree Golf Club
+[12-23 08:51] LOCATE_FAIL  TPC Sawgrass: Stadium
+[12-23 08:52] LOCATE_FAIL  Gozzer Ranch Golf and Lake Club
+[12-23 09:06] BUILT        Erin Hills Golf Course  [parkland]  (best-effort)
+[12-23 09:14] BUILT        Castle Pines Golf Club  [parkland]  (PASS)
+[12-23 09:18] CRAWL_FAIL   Sebonack Golf Club
+[12-23 09:18] LOCATE_FAIL  Monterey Peninsula Country Club: Shore
+[12-23 09:23] CRAWL_FAIL   California Golf Club
+[12-23 09:34] BUILT        Nanea Golf Club  [parkland]  (PASS)
+[12-23 09:40] BUILT        Victoria National Golf Club  [parkland]  (PASS)
+[12-23 09:44] BUILT        Cherry Hills Country Club  [parkland]  (PASS)
+[12-23 09:51] BUILT        Interlachen Country Club  [parkland]  (PASS)
+[12-23 09:55] BUILT        Whispering Pines Golf Club  [parkland]  (PASS)
+[12-23 09:56] LOCATE_FAIL  Congressional Country Club: Blue
+[12-23 10:01] BUILT        Calusa Pines Golf Club  [parkland]  (PASS)
+[12-23 10:01] TIME BUDGET HIT — stopping cleanly at +8 built this run (resumes next run)
+[12-23 10:01] RUN DONE: +8 built, 40 failed this run. Total terrain courses now: 92
