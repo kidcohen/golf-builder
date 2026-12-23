@@ -2128,3 +2128,29 @@
 [12-23 10:01] BUILT        Calusa Pines Golf Club  [parkland]  (PASS)
 [12-23 10:01] TIME BUDGET HIT — stopping cleanly at +8 built this run (resumes next run)
 [12-23 10:01] RUN DONE: +8 built, 40 failed this run. Total terrain courses now: 92
+[12-23 13:13] CLOUD BUILD START: 334 targets, 112 built, 188 to attempt, budget 18000s
+[12-23 13:13] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-23 13:15] CRAWL_FAIL   Camargo
+[12-23 14:05] CRAWL_FAIL   Garden City
+[12-23 14:22] CRAWL_FAIL   Lofoten Links
+[12-23 14:28] CRAWL_FAIL   Oak Hill (East)
+[12-23 14:50] CRAWL_FAIL   Pinehurst No. 2
+[12-23 15:29] CRAWL_FAIL   Prairie Dunes
+[12-23 15:29] LOCATE_FAIL  Real Club Valderrama
+[12-23 15:30] LOCATE_FAIL  Rock Creek Cattle Company
+[12-23 16:26] CRAWL_FAIL   Shanqin Bay
+[12-23 16:39] CRAWL_FAIL   Sleepy Hollow
+[12-23 16:39] LOCATE_FAIL  The Lido (Sand Valley)
+[12-23 17:00] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-23 17:02] CRAWL_FAIL   Banff Springs
+[12-23 17:03] LOCATE_FAIL  Brittas Bay
+[12-23 17:08] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-23 17:08] LOCATE_FAIL  Cape Breton Highlands Links
+[12-23 17:16] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-23 17:17] LOCATE_FAIL  Childress Hall (Upper)
+[12-23 17:21] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-23 17:52] CRAWL_FAIL   Gleneagles (King's)
+[12-23 17:52] LOCATE_FAIL  Jack's Point
+[12-23 18:30] CRAWL_FAIL   Mid Ocean Club
+[12-23 18:30] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[12-23 18:30] RUN DONE: +0 built, 23 failed this run. Total terrain courses now: 92
