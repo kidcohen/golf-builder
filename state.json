@@ -262,7 +262,7 @@
   "rv": 3
  },
  "Camargo": {
-  "status": "CRAWL_FAIL"
+  "status": "LOCATE_FAIL"
  },
  "CapRock Ranch": {
   "status": "BUILT",
@@ -622,7 +622,10 @@
   "rv": 3
  },
  "Nine Bridges": {
-  "status": "CRAWL_FAIL"
+  "status": "BUILT",
+  "cat": "parkland",
+  "audit": "pass",
+  "rv": 3
  },
  "Ocean Dunes": {
   "status": "BUILT",
