@@ -2313,3 +2313,44 @@
 [12-25 10:10] BUILT        The Estancia Club  [desert]  (PASS)
 [12-25 10:10] TIME BUDGET HIT — stopping cleanly at +1 built this run (resumes next run)
 [12-25 10:10] RUN DONE: +1 built, 39 failed this run. Total terrain courses now: 94
+[12-25 13:10] CLOUD BUILD START: 334 targets, 114 built, 186 to attempt, budget 18000s
+[12-25 13:10] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-25 13:11] LOCATE_FAIL  Camargo
+[12-25 13:15] CRAWL_FAIL   Garden City
+[12-25 13:21] CRAWL_FAIL   Lofoten Links
+[12-25 13:25] CRAWL_FAIL   Oak Hill (East)
+[12-25 13:28] CRAWL_FAIL   Pinehurst No. 2
+[12-25 13:40] CRAWL_FAIL   Prairie Dunes
+[12-25 13:41] LOCATE_FAIL  Real Club Valderrama
+[12-25 13:41] LOCATE_FAIL  Rock Creek Cattle Company
+[12-25 13:49] CRAWL_FAIL   Shanqin Bay
+[12-25 13:56] CRAWL_FAIL   Sleepy Hollow
+[12-25 13:57] LOCATE_FAIL  The Lido (Sand Valley)
+[12-25 14:07] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-25 14:13] CRAWL_FAIL   Banff Springs
+[12-25 14:14] LOCATE_FAIL  Brittas Bay
+[12-25 14:23] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-25 14:23] LOCATE_FAIL  Cape Breton Highlands Links
+[12-25 14:33] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-25 14:34] LOCATE_FAIL  Childress Hall (Upper)
+[12-25 14:52] CRAWL_FAIL   County Sligo (Rosses Point)
+[12-25 15:26] CRAWL_FAIL   Gleneagles (King's)
+[12-25 15:26] LOCATE_FAIL  Jack's Point
+[12-25 15:40] CRAWL_FAIL   Mid Ocean Club
+[12-25 15:56] CRAWL_FAIL   Old Head of Kinsale
+[12-25 15:56] LOCATE_FAIL  PGA Golf Club An Ying (Yangtze Dunes)
+[12-25 16:10] CRAWL_FAIL   Punta Espada
+[12-25 16:18] CRAWL_FAIL   Royal St David's
+[12-25 16:31] CRAWL_FAIL   The National (Old)
+[12-25 16:38] CRAWL_FAIL   Wentworth (West)
+[12-25 16:47] CRAWL_FAIL   West Sussex
+[12-25 16:47] LOCATE_FAIL  The Country Club: The Main Course
+[12-25 16:47] LOCATE_FAIL  The Olympic Club: Lake
+[12-25 17:22] CRAWL_FAIL   Congaree Golf Club
+[12-25 17:22] LOCATE_FAIL  TPC Sawgrass: Stadium
+[12-25 17:23] LOCATE_FAIL  Gozzer Ranch Golf and Lake Club
+[12-25 17:41] CRAWL_FAIL   Sebonack Golf Club
+[12-25 17:41] LOCATE_FAIL  Monterey Peninsula Country Club: Shore
+[12-25 18:13] CRAWL_FAIL   California Golf Club
+[12-25 18:13] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[12-25 18:13] RUN DONE: +0 built, 38 failed this run. Total terrain courses now: 94
