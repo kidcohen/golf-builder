@@ -2435,3 +2435,24 @@
 [12-26 18:20] CRAWL_FAIL   Mid Ocean Club
 [12-26 18:20] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-26 18:20] RUN DONE: +0 built, 23 failed this run. Total terrain courses now: 94
+[12-26 21:28] CLOUD BUILD START: 334 targets, 114 built, 186 to attempt, budget 18000s
+[12-26 21:28] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-26 21:36] CRAWL_FAIL   Camargo
+[12-26 22:03] CRAWL_FAIL   Garden City
+[12-26 22:31] CRAWL_FAIL   Lofoten Links
+[12-26 22:37] CRAWL_FAIL   Oak Hill (East)
+[12-26 22:42] CRAWL_FAIL   Pinehurst No. 2
+[12-26 23:30] CRAWL_FAIL   Prairie Dunes
+[12-26 23:30] LOCATE_FAIL  Real Club Valderrama
+[12-26 23:31] LOCATE_FAIL  Rock Creek Cattle Company
+[12-27 00:12] CRAWL_FAIL   Shanqin Bay
+[12-27 00:40] CRAWL_FAIL   Sleepy Hollow
+[12-27 00:41] LOCATE_FAIL  The Lido (Sand Valley)
+[12-27 00:55] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-27 01:11] CRAWL_FAIL   Banff Springs
+[12-27 01:11] LOCATE_FAIL  Brittas Bay
+[12-27 02:18] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[12-27 02:18] LOCATE_FAIL  Cape Breton Highlands Links
+[12-27 02:57] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[12-27 02:57] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[12-27 02:57] RUN DONE: +0 built, 18 failed this run. Total terrain courses now: 94
