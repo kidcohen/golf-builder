@@ -2456,3 +2456,17 @@
 [12-27 02:57] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
 [12-27 02:57] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-27 02:57] RUN DONE: +0 built, 18 failed this run. Total terrain courses now: 94
+[12-27 04:36] CLOUD BUILD START: 334 targets, 114 built, 186 to attempt, budget 18000s
+[12-27 04:36] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-27 04:47] CRAWL_FAIL   Camargo
+[12-27 05:29] CRAWL_FAIL   Garden City
+[12-27 06:10] CRAWL_FAIL   Lofoten Links
+[12-27 06:51] CRAWL_FAIL   Oak Hill (East)
+[12-27 07:33] CRAWL_FAIL   Pinehurst No. 2
+[12-27 08:14] CRAWL_FAIL   Prairie Dunes
+[12-27 08:14] LOCATE_FAIL  Real Club Valderrama
+[12-27 08:15] LOCATE_FAIL  Rock Creek Cattle Company
+[12-27 08:56] CRAWL_FAIL   Shanqin Bay
+[12-27 09:37] CRAWL_FAIL   Sleepy Hollow
+[12-27 09:37] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[12-27 09:37] RUN DONE: +0 built, 11 failed this run. Total terrain courses now: 94
