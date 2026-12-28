@@ -2530,3 +2530,19 @@
 [12-28 10:08] CRAWL_FAIL   Trump International Golf Links (Old)
 [12-28 10:08] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [12-28 10:08] RUN DONE: +0 built, 13 failed this run. Total terrain courses now: 94
+[12-28 15:44] CLOUD BUILD START: 334 targets, 114 built, 186 to attempt, budget 18000s
+[12-28 15:44] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[12-28 15:44] LOCATE_FAIL  Camargo
+[12-28 15:45] CRAWL_FAIL   Garden City
+[12-28 16:49] CRAWL_FAIL   Lofoten Links
+[12-28 16:57] CRAWL_FAIL   Oak Hill (East)
+[12-28 17:00] CRAWL_FAIL   Pinehurst No. 2
+[12-28 17:43] CRAWL_FAIL   Prairie Dunes
+[12-28 17:43] LOCATE_FAIL  Real Club Valderrama
+[12-28 17:44] LOCATE_FAIL  Rock Creek Cattle Company
+[12-28 18:15] CRAWL_FAIL   Shanqin Bay
+[12-28 18:55] CRAWL_FAIL   Sleepy Hollow
+[12-28 18:56] LOCATE_FAIL  The Lido (Sand Valley)
+[12-28 19:14] CRAWL_FAIL   Trump International Golf Links (Old)
+[12-28 19:45] CRAWL_FAIL   Banff Springs
+[12-28 19:46] LOCATE_FAIL  Brittas Bay
