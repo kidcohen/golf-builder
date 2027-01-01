@@ -2749,3 +2749,26 @@
 [01-01 04:23] CRAWL_FAIL   Sleepy Hollow
 [01-01 04:24] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [01-01 04:24] RUN DONE: +0 built, 11 failed this run. Total terrain courses now: 94
+[01-01 05:39] CLOUD BUILD START: 334 targets, 114 built, 186 to attempt, budget 18000s
+[01-01 05:39] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[01-01 05:39] LOCATE_FAIL  Camargo
+[01-01 05:40] CRAWL_FAIL   Garden City
+[01-01 06:24] CRAWL_FAIL   Lofoten Links
+[01-01 06:45] CRAWL_FAIL   Oak Hill (East)
+[01-01 06:46] CRAWL_FAIL   Pinehurst No. 2
+[01-01 07:30] CRAWL_FAIL   Prairie Dunes
+[01-01 07:30] LOCATE_FAIL  Real Club Valderrama
+[01-01 07:30] LOCATE_FAIL  Rock Creek Cattle Company
+[01-01 08:12] CRAWL_FAIL   Shanqin Bay
+[01-01 08:46] CRAWL_FAIL   Sleepy Hollow
+[01-01 08:47] LOCATE_FAIL  The Lido (Sand Valley)
+[01-01 08:59] CRAWL_FAIL   Trump International Golf Links (Old)
+[01-01 09:00] CRAWL_FAIL   Banff Springs
+[01-01 09:00] LOCATE_FAIL  Brittas Bay
+[01-01 09:41] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[01-01 09:41] LOCATE_FAIL  Cape Breton Highlands Links
+[01-01 10:26] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[01-01 10:26] LOCATE_FAIL  Childress Hall (Upper)
+[01-01 10:47] CRAWL_FAIL   County Sligo (Rosses Point)
+[01-01 10:47] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[01-01 10:47] RUN DONE: +0 built, 20 failed this run. Total terrain courses now: 94
