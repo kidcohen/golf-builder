@@ -2799,3 +2799,24 @@
 [01-01 19:41] CRAWL_FAIL   Old Head of Kinsale
 [01-01 19:41] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
 [01-01 19:41] RUN DONE: +0 built, 24 failed this run. Total terrain courses now: 94
+[01-01 23:19] CLOUD BUILD START: 334 targets, 114 built, 186 to attempt, budget 18000s
+[01-01 23:19] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[01-01 23:20] LOCATE_FAIL  Camargo
+[01-01 23:27] CRAWL_FAIL   Garden City
+[01-01 23:49] CRAWL_FAIL   Lofoten Links
+[01-02 00:22] CRAWL_FAIL   Oak Hill (East)
+[01-02 00:30] CRAWL_FAIL   Pinehurst No. 2
+[01-02 01:00] CRAWL_FAIL   Prairie Dunes
+[01-02 01:00] LOCATE_FAIL  Real Club Valderrama
+[01-02 01:00] LOCATE_FAIL  Rock Creek Cattle Company
+[01-02 01:42] CRAWL_FAIL   Shanqin Bay
+[01-02 02:14] CRAWL_FAIL   Sleepy Hollow
+[01-02 02:14] LOCATE_FAIL  The Lido (Sand Valley)
+[01-02 02:34] CRAWL_FAIL   Trump International Golf Links (Old)
+[01-02 02:40] CRAWL_FAIL   Banff Springs
+[01-02 02:40] LOCATE_FAIL  Brittas Bay
+[01-02 03:14] CRAWL_FAIL   Cabo del Sol (Cove Club)
+[01-02 03:14] LOCATE_FAIL  Cape Breton Highlands Links
+[01-02 03:39] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
+[01-02 03:40] LOCATE_FAIL  Childress Hall (Upper)
+[01-02 04:08] CRAWL_FAIL   County Sligo (Rosses Point)
