@@ -2820,3 +2820,17 @@
 [01-02 03:39] CRAWL_FAIL   Carne (Wild Atlantic Dunes)
 [01-02 03:40] LOCATE_FAIL  Childress Hall (Upper)
 [01-02 04:08] CRAWL_FAIL   County Sligo (Rosses Point)
+[01-02 13:09] CLOUD BUILD START: 334 targets, 114 built, 186 to attempt, budget 18000s
+[01-02 13:09] LOCATE_FAIL  St Patrick's Links (Rosapenna)
+[01-02 13:34] CRAWL_FAIL   Camargo
+[01-02 14:15] CRAWL_FAIL   Garden City
+[01-02 14:56] CRAWL_FAIL   Lofoten Links
+[01-02 15:38] CRAWL_FAIL   Oak Hill (East)
+[01-02 16:19] CRAWL_FAIL   Pinehurst No. 2
+[01-02 17:00] CRAWL_FAIL   Prairie Dunes
+[01-02 17:01] LOCATE_FAIL  Real Club Valderrama
+[01-02 17:01] LOCATE_FAIL  Rock Creek Cattle Company
+[01-02 17:42] CRAWL_FAIL   Shanqin Bay
+[01-02 18:24] CRAWL_FAIL   Sleepy Hollow
+[01-02 18:24] TIME BUDGET HIT — stopping cleanly at +0 built this run (resumes next run)
+[01-02 18:24] RUN DONE: +0 built, 11 failed this run. Total terrain courses now: 94
